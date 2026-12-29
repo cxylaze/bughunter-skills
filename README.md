@@ -1,8 +1,8 @@
 # Bughunter Skills
 
-Koleksi 130 skill Markdown untuk bug bounty dan security audit.
+Koleksi 131 skill Markdown untuk bug bounty dan security audit.
 
-- **Bughunter / Agentic Bughunter:** 114 skill — XSS, IDOR, auth bypass, SSRF, RCE, SQLi, CSRF, JWT, OAuth, GraphQL, file upload, race condition, recon, triage, anti-duplicate, report writing, web2/web3 audit.
+- **Bughunter / Agentic Bughunter:** 115 skill — XSS, IDOR, auth bypass, SSRF, RCE, SQLi, CSRF, JWT, OAuth, GraphQL, file upload, race condition, recon, triage, anti-duplicate, headless display, report writing, web2/web3 audit.
 - **Cilucilok:** 16 skill — audit methodology, differential review, false-positive check, fork PoC discipline, invariant fuzzing, live-path verification, manual repro evidence, web3 hunt checklists.
 
 Semua file di repo ini Markdown saja, tanpa script/hook. Gunakan hanya pada program yang memberi izin, scope resmi, akun dummy sendiri, dan bukti reproducible.
@@ -46,6 +46,7 @@ Semua file di repo ini Markdown saja, tanpa script/hook. Gunakan hanya pada prog
 - [bughunter-exploit-completion](skills/bughunter-exploit-completion/SKILL.md)
 - [bughunter-exploit-research](skills/bughunter-exploit-research/SKILL.md)
 - [bughunter-grill-me](skills/bughunter-grill-me/SKILL.md)
+- [bughunter-headless-display](skills/bughunter-headless-display/SKILL.md)
 - [bughunter-hunt-api-misconfig](skills/bughunter-hunt-api-misconfig/SKILL.md)
 - [bughunter-hunt-aspnet](skills/bughunter-hunt-aspnet/SKILL.md)
 - [bughunter-hunt-ato](skills/bughunter-hunt-ato/SKILL.md)
