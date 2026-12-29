@@ -1,8 +1,8 @@
 # Bughunter Skills
 
-Koleksi 131 skill Markdown untuk bug bounty dan security audit.
+Koleksi 132 skill Markdown untuk bug bounty dan security audit.
 
-- **Bughunter / Agentic Bughunter:** 115 skill — XSS, IDOR, auth bypass, SSRF, RCE, SQLi, CSRF, JWT, OAuth, GraphQL, file upload, race condition, recon, triage, anti-duplicate, headless display, report writing, web2/web3 audit.
+- **Bughunter / Agentic Bughunter:** 116 skill — XSS, IDOR, auth bypass, SSRF, RCE, SQLi, CSRF, JWT, OAuth, GraphQL, file upload, race condition, recon, triage, anti-duplicate, self-correction, headless display, report writing, web2/web3 audit.
 - **Cilucilok:** 16 skill — audit methodology, differential review, false-positive check, fork PoC discipline, invariant fuzzing, live-path verification, manual repro evidence, web3 hunt checklists.
 
 Semua file di repo ini Markdown saja, tanpa script/hook. Gunakan hanya pada program yang memberi izin, scope resmi, akun dummy sendiri, dan bukti reproducible.
@@ -119,6 +119,7 @@ Semua file di repo ini Markdown saja, tanpa script/hook. Gunakan hanya pada prog
 - [bughunter-regression-hunting](skills/bughunter-regression-hunting/SKILL.md)
 - [bughunter-report-writing](skills/bughunter-report-writing/SKILL.md)
 - [bughunter-security-arsenal](skills/bughunter-security-arsenal/SKILL.md)
+- [bughunter-self-correction](skills/bughunter-self-correction/SKILL.md)
 - [bughunter-supply-chain-attack-recon](skills/bughunter-supply-chain-attack-recon/SKILL.md)
 - [bughunter-triage-validation](skills/bughunter-triage-validation/SKILL.md)
 - [bughunter-vmware-vcenter-attack](skills/bughunter-vmware-vcenter-attack/SKILL.md)
