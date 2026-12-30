@@ -1,0 +1,73 @@
+name: browser_login_handoff
+title: Browser Login Handoff
+description: Hand a browser sign in, secure card, takeover, purchase payment, token, API key, device sign in, or external runtime session, disconnect, or dummy login to the user with the exact account, destination, and screen prepared and one step at a time, so they never hunt for the control, mix up accounts or keys, choose a lookalike route, or transcribe a secret.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:fcb3401b-98ad-4ae1-9096-6df044d75d75
+  - message:6471e332-4d34-4330-a0af-9986bc69ac35
+  - message:5ab5c685-09cc-4f62-a703-9a8a9ed51b17
+  - message:4d691147-b866-43eb-a4df-87a4c1e39d3e
+  - message:1d1dd19f-1c91-4d7c-b209-d2f746bb5ca0
+  - message:bddc86d7-3571-41f1-8092-bf33e6fd5a70
+  - message:fa2bb6e0-1701-43b7-8419-91a67c93254d
+  - message:d5c3bc53-6457-4de9-9d9e-9342f34d26b9
+  - message:5128969a-3f95-42f2-a130-89af8d1761dc
+  - message:32aed911-ad8a-4c83-a944-4d83671a405d
+  - message:31781f8b-9345-4469-b95e-774a1cb7cde5
+  - message:b3fdc9f8-187b-4a10-8c01-375d69ecadf4
+  - message:4248e3a8-3184-4217-b3c1-66827ee5d9ef
+  - message:480f8d95-6086-4a8c-9f70-d0f30fd0f87c
+  - message:40f366ab-4d64-4376-9c07-63add351d90a
+  - message:02cf02de-4796-4f89-8047-f438b03c01f4
+  - message:c068f5e3-7023-4758-a2e7-6477b5e4001e
+  - message:1c9ba4dd-1deb-4144-90a5-5900fd4d4354
+  - message:72f2a711-516a-4c61-94c4-e2d9a0a965b6
+  - message:614899b6-33f6-4c81-b65e-372bf6543266
+  - message:f1cb0185-3b8f-4656-8c67-e7811eaaa45e
+  - message:09e2e644-390c-4609-a5ba-6ddb8ded7976
+  - message:308f29f2-9980-4606-80cc-ca59b1ce1f42
+  - message:7c0470dc-0cd2-489e-a7a6-78116e298f7b
+  - message:6e8a9ebf-0ba9-4e9f-819a-fb61f203d745
+  - message:7250ec18-b7a6-4723-887d-fb782986dc72
+  - message:5f9fcb9c-d8d6-4c70-8110-a5c92a976762
+  - message:814a136e-8bba-45d4-ad1a-ac95b909aa01
+  - message:57b137cb-9bb7-41d0-b1bc-e1edd60bd251
+  - message:2833bc72-6ca9-43f2-b877-d29cae681932
+  - message:75991104-3d7d-4f36-9d52-8c1cb9c4e087
+  - message:40ffa81a-467f-41cd-ab64-cbd26c7f65e4
+  - message:c51c9a58-96e6-495b-b274-2ffcc5badf03
+  - message:d7d570fe-e9eb-419d-89c9-152877f658be
+  - message:58b76a73-3dfc-41bb-9977-b43cbc5a5d6a
+  - message:d41ef34b-6e16-4856-9c2b-de5951a06b86
+  - message:6b945f51-a6c5-4ec3-8abc-ed17ead24179
+  - message:2c3523fd-3098-4757-babd-71b316638183
+  - message:2ba566f9-23a8-4c42-82eb-fabab6a12e6a
+  - message:18a4c330-140a-4011-abd7-8547832d351f
+  - message:dd6ce8e7-a6ff-47d6-9bc4-f0890e367549
+  - message:cd1008ee-4b06-8fb0-af1a-1aa1ef216bf3
+  - message:0435db22-a6d9-8fee-b8ed-6c46c6106c04
+  - message:396ef49d-a5d2-8745-92cb-d3e88e03cc31
+  - message:97284ce8-0d41-877a-a29d-3223ed3125c2
+  - message:6488ba61-7be3-8449-accf-44d475138231
+  - message:assistant-msg-01a2bd30-2280-7c94-98c1-47038aec417c
+  - message:assistant-msg-01a2bd2c-5068-7129-a57e-c344f4ef9ca2
+  - message:c35e1cd1-9da1-4bba-9d6b-5ae78bd49297
+  - message:assistant-msg-75ebdcea-c3fb-5427-ba6c-cb757677aced
+  - message:assistant-msg-32ff1d37-4511-6ad9-992f-c1fb317cbe80
+  - message:a803afa2-ee83-89af-b8fc-31838ffee486
+  - message:c3c4bec1-dfb2-8802-b950-acdaf47b18e6
+  - message:f31d779f-b03e-8f17-ac36-e88fbb42db67
+  - message:983fe3f9-302c-4a0e-ada1-f35432fb8c1a
+  - message:01497c73-4c59-4c38-9a06-007a0b75a682
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Every handoff names the exact site, account, identifier, and code destination, presents one destination matched secure card or live takeover control in the asking message, and verifies the resulting session before advancing. Secrets never move through chat, screenshots, or transcription out of the agent tab, and scoped in tab tokens are revoked without display. Failed sign ins and rejected keys are diagnosed by submitted identifier, account, type, scope, mode, and region before one changed retry. Device guidance separates self hosted routes from trial and paid lookalikes one verified screen at a time, and purchase takeover is prepared to payment only. External runtime connection is proven by a test task reply, work runs in one session with one consolidated prompt and reported time and cost, a stop or disconnect is verified piece by piece with what still works for the user alone stated, and an external agent dummy login happens only on a user controlled screen with no secret sent to the agent or its provider.
+    window_days: 30
+  needs_review: false
+  rationale: Across 2026-12-24 and 2026-12-25 the same handoff loop recurred on unrelated sites. The user had to ask three times for the exact account email to be filled or corrected before entering a password, asked where the secure card was on three separate setups, asked where to take over after being told to take over, and hit a wrong password result in a flow where the identifier had already needed correction. A token setup then designed around copying a long code out of the agent tab failed because that clipboard does not reach the user device, the user could not type it to completion, and later steps still left them asking where the card and the destination field were after a click landed on dialog text instead of the focused field. No shipped or managed skill covers preparing the exact tab and account, putting the card in the asking message, or routing around transcription with an in tab scoped token. The custom connector token amendment covers provider placement and 404 diagnosis, not browser sign in handoffs. This skill teaches only that handoff layer and keeps secret handling inside secure entry or the tab itself. On 2026-12-26 the loop recurred in narrower forms the first version did not name. A card was promised without being in the asking message, then two cards for two sites were presented together and the user had to ask which was which before the account switch stuck. An alias address was used without first stating why or where its code would land, forwarding was asserted before any message arrived, and the user asked repeatedly why the main inbox was not used. A tab locked read-only to the first account was still treated as the place to enter the second account, and an API key flow was set up so the user was expected to copy a secret out of the agent tab. Update 2026-12-27. Interleaved targets left the user asking where the secure setup and the named tab were, what to do next after copying a key, where the secure page was, whether it was the earlier key or a new one, which type to choose, and where it connects, with a rejected key answered by re-copy the whole key before account type and scope were checked. Guiding a phone app connection to an existing self hosted instance, the user selected the wrong sign in method, chose a seven day trial on a lookalike route, and twice sent screenshots asking which entry to open, which only settled once the exact self hosted label and the paid label not to tap were named one screen at a time. Update 2026-12-28. Interleaved cards again left the user asking where the secure card was. A purchase takeover was described as ready before any live browser control was present, the user asked where the browser and the create button were, and told the agent to choose the specification so only payment remained. A secure card for one destination was presented for a server password step, leaving the user asking what to fill in, and a card for a provider the user had just switched away from still appeared. A deleted key was answered with a request to send a screenshot of a new key, and an earlier key read from a screenshot was rejected as invalid. A login was reported saved before the session was verified and then failed generically. Connection to an external runtime was claimed before a test task proved it, and the first real test was then rejected. Update 2026-12-30. Delegating to an external runtime sprawled into many sessions and requests until the user said there were too many requests, ordered one session only and all created sessions stopped, then ordered the gateway off, skills reset, and every connection deleted, and asked repeatedly whether the agent was still connected and whether the runtime could run alone. Dummy login for that runtime was also requested repeatedly, with headless display and a takeover screen conflated. The skill now requires one session and one consolidated prompt with time and cost reported, piece by piece verification of a stop or disconnect with what still works for the user alone, reconnection only on a fresh command, and dummy login only on a verified user controlled screen with no secret sent to the agent or its provider.
+  review_after: '2027-01-30T04:47:00+08:00'
+  reviewed_at: '2026-12-30T04:47:00+08:00'

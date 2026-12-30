@@ -1,0 +1,25 @@
+name: browser_wallet_listing_verification
+title: Browser Wallet Listing Verification
+description: Verify a browser wallet session and an off-chain listing signature before reporting a listing as made, when a marketplace needs a signed order.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-11e7fbb8-046a-23ea-894a-cc65fbdfcbab
+  - message:assistant-msg-b5657286-85b0-c800-8688-c24b935a6508
+  - message:assistant-msg-ce8097e4-f471-4427-b4ae-cc8ca2f39460
+  - message:assistant-msg-7153a08b-497a-44c1-8592-d7951779a294
+  - message:assistant-msg-82a067e9-138a-4436-997a-ae158beab00f
+  - message:assistant-msg-8071418b-f840-48c7-9656-c84ac4ae8aa0
+  - message:assistant-msg-a98c7c0b-8bf5-476e-8572-175cbc43fbcc
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Browser wallet listing objectives show same-tab address verification before any listing step, no listing reported before the marketplace listing check confirms it, and no repeated rejected signature format or blind Secure Auto Sign retry.
+    window_days: 30
+  needs_review: false
+  rationale: 'The Mintra #289 listing loop repeated the same failure across 2026-10-29T16:14 to 16:30 UTC. The browser tab kept showing CONNECT WALLET with no address while the user repeatedly said the wallet was connected, each attempt produced a new QR code, and the marketplace check still showed listing null. In parallel the user changed the price from 0.0002 to 0.0013 to 0.002 BNB and then to market floor, and each change was acknowledged as sent or applied while no listing existed at any price. The off-chain route also failed distinctly from on-chain calldata checks. Raw typed data was rejected with 953004, a versioned wrapper preview then succeeded for token 289 at 0.00019 BNB, but execution was blocked by Secure Auto Sign not being enabled with error 351509, and a retry still failed. Separately the SOLVD login succeeded only after combining a separate recovery value 00 into v 1b for a 65 byte signature. The existing managed evm_contract_call_verification skill covers on-chain calldata words and post-execution chain reads, but it does not cover same-tab browser session verification, pending versus applied price reporting, the versioned wrapper fallback, the Secure Auto Sign prerequisite, or signature assembly. This new skill teaches exactly those missing checks without duplicating the on-chain skill.'
+  review_after: 2026-11-29T01:22:01.967508+00:00
+  reviewed_at: 2026-10-30T01:22:01.967508+00:00
+  run_id: sirun_69c542b5d0404cfd82bfba4ad331ae50

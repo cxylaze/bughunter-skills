@@ -1,0 +1,49 @@
+name: bug_bounty_report_disposition
+title: Bug Bounty Report Disposition
+description: Decide, label, hand off, and close bug bounty findings without over gating, reporting small anomalies and dugaan with an exact ledger, warning once on odds, handling payout rail and duplicate disputes on proof, and closing every submit command with landed proof or an explicit not submitted correction.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:cc873de3-e55b-473f-b7e5-31d807f1ef2e
+  - message:30bea12a-3fcf-4240-a66e-d301070ce468
+  - message:6dd09c21-9a76-43e8-9e00-3081e4755caa
+  - message:019eb178-dc70-41e0-b9e0-c94342e41bcd
+  - message:d354fa50-f94b-421e-890d-6bcc6ec25173
+  - message:a1113b54-28f5-42c7-bf09-efec9530e02b
+  - message:5a762353-e8cf-485d-9986-f26573a68c24
+  - message:dc4ff1d5-b92c-4df1-9dae-215bc223720f
+  - message:39a9634a-d7f4-4523-ab46-b16dc111d1f9
+  - message:c7b7be3a-82de-445f-9f62-0ed76c67bfbb
+  - message:72140b5a-5373-4374-b61f-ada6b7d8fbfd
+  - message:2c5f8885-3c4f-4c20-b692-0829956058c0
+  - message:98ca0cce-db9a-426c-9e18-3aa6f2174218
+  - message:1dd5c855-6fa6-4527-a140-f885d1a07cbd
+  - message:95e99e93-05de-4649-8931-ca8d65e4ab54
+  - message:f813051e-904b-4f59-b18e-d755ab0e942d
+  - message:bb15188f-72a3-427a-9568-68edf051897c
+  - message:80c5015b-dacc-4c83-9b1f-b614bbc5c6cf
+  - cron run 96d4e211-b1fb-40d9-b328-42f1072bff8f on 2026-12-28
+  - message:178d78a4-c9cb-45c3-b142-505f2587a67e
+  - message:c83a81a5-5645-4381-8391-0efbbe6b5eec
+  - message:3a146388-7dbe-40b8-871d-0172a16c9d72
+  - message:e7620347-8974-4757-9c8e-78f2b827669c
+  - message:assistant-msg-3dd3b11b-84fa-e12a-4ef1-daa73b21d6e0
+  - message:0ed9f16c-561d-4463-b2de-fe84f6c3ef3d
+  - message:21c0f604-40be-4b40-8a17-ec01729e1903
+  - message:assistant-msg-e6b34374-fc33-1632-d818-5f0ba721d5f7
+  - message:63b9a4e2-fa22-4893-a3fc-ea1dc343b7f3
+  - message:ca08df7b-e6c9-8b3c-a0f0-90b021fb9456
+  - message:2b8bfd85-ed42-4a5c-8188-fde09f532e1f
+  - message:assistant-msg-01a2c3a1-98d5-7552-a0c9-bde04807e0c3
+  - message:assistant-msg-5d9b6a53-7fb5-af0a-c8a5-33d6d437e979
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Every finding carries its proof level, with dugaan labelled in status and draft and submit ready zero reported only with the clean, inconclusive, blocked ledger. Odds and duplicate risk are stated once without vetoing the user risk call, while AI testing bans, personal send rules, mandated format and disclosure, and evidence honesty remain hard lines. Drafts are verified live against draft and sent state, subjects carry explicit severity, and status answers use one consolidated ledger keeping same program reports distinct. Queues run strongest first within rate limits, with form values verified before each attempt, closure scope confirmed by identifier, and deadline risk escalated before windows run out. A payout rail mismatch follows the user standing rule without wallet or exchange identifiers in the first report, first finder is claimed only with dated proof, a self built vulnerable local dummy is labelled a training probe, and a dashboard update is claimed only after reading back the changed row.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-24 a weak residual report was held behind internal do not submit and do not send gates across several drafts while the user repeatedly said not to hold it, that small valid bugs should still be submitted, and that the risk of sending was theirs. The same session corrected the handoff shape three times, asking for reports to programs that reject AI to be saved as drafts for personal sending, for email subjects to carry the bug level, and for long titles to move into the body description, and it closed with instructions to report even small bugs and never claim no bug without a ledger. The existing non-managed hunt skill says never to submit weak findings and to say no credible finding plainly, which points the other way and cannot be edited by this job, and the report writing skills cover templates rather than disposition. This narrow managed skill covers only the decision and handoff layer, keeps program rules on AI testing and personal verification as hard lines, and does not duplicate hunting or report templates. Update 2026-12-27. A submit command for a local replica report was answered as submission running and proof to follow before the program agent sent ban was applied, then corrected to a personal draft, and the user had to ask whether that program meant two bugs. A second submit command was likewise answered as running, repeated by the user minutes later, and the report was still a draft hours afterwards with no correction of the earlier claim, while the second reviewer repeatedly asked for exact sent proof for the ledger and warned against resubmitting on the unverified claim. Status answers came as fragments, so total waiting, what are they, what is unsubmitted, and is that not already submitted for two different programs each needed separate follow ups. A scheduled queue retrying one report every five hours failed five runs in a row on a platform limit and a verification challenge with twenty two reports queued against a near deadline and no escalation of the priority or channel decision. Update 2026-12-28. A report was directed to a mailbox draft that did not exist because it had already been sent the day before, and the user found the gap. Candidate zero was reported repeatedly while surfaces stayed blocked for media, trial, tenant, or provisioning access, until the user corrected it three times in minutes and later said a dugaan must not be sold as a finding. Inconclusive and local only drafts were then sent on a send everything command, one in plain form where the program required encryption. A duplicate statement closed a whole distinct queue and its schedule, reversed minutes later, and a queued form left open across retries drifted in severity and disclosure answers. A team acknowledgement the same day was correctly reported as Pending, not Approved. Update 2026-12-30. The user changed the payout rule so a PayPal only program is still hunted and submitted with crypto or exchange payment negotiated after approval, asked for a first finder claim on a duplicate closed report with no dated proof in hand, asked whether probes against a deliberately vulnerable local dummy were a finding, and a dashboard update was claimed before its slug was found missing and corrected after. Team acknowledgement and duplicate classification again held as Pending and Duplicate, never Approved. The skill now records payout rail as a gate fact under the standing rule with identifiers withheld until approved payout, requires dated proof for first finder, labels self built dummy probes as training, and requires dashboard read back before claiming an update.
+  review_after: '2027-01-30T04:47:00+08:00'
+  reviewed_at: '2026-12-30T04:47:00+08:00'
