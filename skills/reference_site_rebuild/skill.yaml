@@ -1,0 +1,38 @@
+name: reference_site_rebuild
+title: Reference Site and Bot Rebuild
+description: Build an original site or chat bot like a reference the user links, verifying the reference, keeping one spec ledger with deletions that stay deleted, and proving each live panel or flow before claiming it fixed.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:50a23ee4-d83a-8a93-b557-1c9bd7375073
+  - message:assistant-msg-f054fd51-f2a8-401e-b08b-42a6cefd0207
+  - message:assistant-msg-6ab67a0c-8d30-a53e-564e-6252d03c6767
+  - message:555ded50-733d-8a37-83ea-144375887b2d
+  - message:4c605797-4810-805b-bee3-a99463069844
+  - message:assistant-msg-a186881a-4508-b740-0296-c1ca115a0a34
+  - artifact situs-wishmas
+  - artifact lentera-kado-publik
+  - message:7ee421f8-a828-80ac-aaa3-7fdaf279c111
+  - message:3b672e49-4e72-82ae-8695-9ce1844ec939
+  - message:42a2c6f1-0f9c-886a-8449-213112311288
+  - message:21165b40-f392-8def-82e2-3d1ef13a7141
+  - message:assistant-msg-17a7946c-a944-4211-bc87-46b0b135995f
+  - artifact web-inscription-mint
+  - message:b5a22d8a-0530-8c0b-950d-bab707e8d27a
+  - message:df39a48d-fd54-8554-b3cd-3e546067c742
+  - message:6656e888-0a6a-80ba-b580-3139bf47039c
+  - message:727bb381-5643-8793-8430-a69104f32781
+  - message:b182d306-ae2a-881e-ad1d-f6c4ea761675
+  - message:eb28abf3-b315-8e88-824c-a2abcf451fa6
+  - message:assistant-msg-0977e6f5-93c5-4ebe-961d-24bff7acfd31
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Reference rebuilds describe only a verified reference concept or label indexed evidence and unknowns, settle public link versus shared data before the first build, and report any main flow step the probe did not complete as unverified instead of working. A detailed spec is kept as one ledger with flow direction, deletions that never reappear without approval, wanted flows a cleanup never deletes, and public and private surfaces separated, read back for confirmation before a broad edit. Each live panel or page is verified by its exact shown text before an edit is claimed fixed, a bot runs one poller per token, and builds that gate on sign in, wallet, or payment settle the real integration before claiming the gate works.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-21 the user linked a Christmas site and asked for one like it, the second reference site request in two days. Before the reference check returned, the reply described a guessed concept, a shared Christmas tree with wishes as ornaments and gift pledges, which the indexed pages then disproved. The real core was creating a Christmas wishlist without sign-up, exploring wishlists from around the world, and payments going directly to the owner, while the live site itself timed out and served only a default server page. The correction was made plainly and the shared data version was built with an original identity, but its explore and community shape signalled public sharing that was never settled up front. Only after delivery did the user ask for the site link, which forced a second public link build whose data is not shared between visitors. That second build also showed a reporting gap, because its probe filled the form and saw the preview change but never completed the submit that generates the share code, yet the delivery message presented receiving a card and code as established behaviour. No shipped or managed skill covers rebuilding a reference site. This skill teaches verifying the concept before describing it, using indexed evidence with explicit unknowns when the reference is down, settling public sharing against shared data before the first build, and probing the main flow through its final submit before claiming it works. Update 2026-12-23: a third reference build, an inscription mint site, iterated through payment, chain, supply, and theme changes with honest limits stated, but the user still found the connect wallet button doing nothing in an in app browser, the connect account step was only a locally stored handle because no OAuth client ID had been settled, a language edit appeared not to land because the version the user opened lagged the build, and the published public link kept serving the previous version until synced. The skill now settles real integration credentials before building gates on them, labels typed handles as unverified, requires wallet connection to work or explain itself without an injected wallet, and probes the published version the user opens. Update 2026-12-30. A public chat bot rebuilt from reference bots over one evening looped on spec drift. Deleted stock text, stars and premium panels, chain labels, and a maximum limit kept reappearing, wanted transfer exchange and payment flows were deleted in cleanups, buy and sell identifier direction was swapped, and each correction was answered with a one line echo confirmation while the next user screenshot showed the old panel still live, until the user asked for the spec to be read back for checking, then ordered a restart from zero under a new reference. Two instances polling one bot token also served stale menus in turns. The skill now keeps one spec ledger with direction, deletion and wanted lists that outrank any reference, public and private surfaces, a read back checklist, panel by panel live verification before claiming fixed, and one poller per token.'
+  review_after: '2027-01-30T04:47:00+08:00'
+  reviewed_at: '2026-12-30T04:47:00+08:00'
