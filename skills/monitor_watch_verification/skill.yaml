@@ -1,0 +1,27 @@
+name: monitor_watch_verification
+title: Monitor and Watch Verification
+description: Verify token balances, listing coverage, source blindness, and watch watermarks before reporting a monitor or sale watch result.
+category: Finance
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - wallet-free-mint-watch-report-only
+  - cron run c845b8a3-1261-476a-a994-ac77182e19b6
+  - load_evidence window 2026-10-31 to 2026-11-01
+  - custom skill evm_contract_call_verification revision dab67a664ad89cd287c7e79b3e2c020739c125d6c0bf30c82d3c8aba418eeccd
+  - custom skill browser_wallet_listing_verification revision 9ef6dfba3112647317d99ce1656b0c244f47ef6672325a8183a37737b9c91ae7
+  - cron board-auto-sell-liquidity runs 2026-12-13 to 2026-12-16
+  - cron run 4bf16c15-b5cd-4902-9a15-73a32881f170
+  - cron upbit-listing-watch runs 867fba44-f443-4457-9ca7-c75d2514a0ee and 3e987dbf-e80e-490f-9cf4-754ae77e1216 on 2026-12-19
+  - cron board-auto-sell-liquidity run cbc1d982-2f6b-4ec2-a485-aba01008901f on 2026-12-21
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Monitor and sale-watch objectives in the window show canonical address checks, dual-source agreement or an explicit unverified label, empty reads never reported as zero, and watch reports that reconcile coverage before claiming coverage, with no repeat of a wrong-address or typo balance report and no listed item claimed as watched while absent from the watch file, and a watch whose primary source is unreachable reported as blind or degraded rather than as a verified no-change result, with the watermark left at the last verified point through failed runs and backfilled on the next successful one. An origin unreachable failure such as a tunnel error or 530 response is reported as blindness, never as a sign-in problem needing a saved login.
+    window_days: 30
+  needs_review: false
+  rationale: 'Three monitor runs on 2026-10-31 repeated the same shape of failure: a balance was unverifiable from an empty RPC reply, then a wrong token contract was used alongside an empty RPC reply, then a token address typo was used, each time requiring correction against a verified address. Separately, a sale watch held only two listed items while an escrowed marketplace listing was absent from it, repeating an earlier uncovered sale miss. The two managed skills read for overlap cover on-chain calldata word checks before execution and same-tab browser listing session and signature checks, but neither covers a canonical address registry for recurring reads, dual-source agreement, treating an empty reply as unverified rather than zero, snapshot comparison, or reconciling a watch file against actual listed inventory with escrow semantics for sale versus cancellation. This single skill teaches exactly those missing checks without copying specific addresses or task records into the file, and no second proposal is made for the generic delegated tool failures, which carry no failure detail that would support a distinct instruction. Update 2026-12-16: an hourly liquidity watch failed every run from 2026-12-13 to 2026-12-16 because its primary backend stayed unreachable with a tunnel error and 530 responses, while fallback on-chain and DEX pair checks could not settle the backend order book or graduation fields the job exists to watch. The skill now also teaches naming which fields only the primary source settles, labelling fallback coverage, reporting blindness instead of quiet no-change, and surfacing the scope choice once without changing cadence or scope unasked. Update 2026-12-19: two consecutive listing-watch runs failed on search errors in both languages and correctly left the watermark at the last verified time with the failure logged, so the next successful run still has to cover the blind window. The skill now states that rule directly, since advancing the watermark past an unchecked period would skip any announcement inside it permanently. Update 2026-12-22: the 2026-12-21 14:47 WIB liquidity watch run again found the primary backend returning a tunnel error and 530 responses with fallback reads labelled and no sale, which the skill already teaches, but the handoff classified it as sign-in needed and paused for a user action even though no login page was ever reached. The skill now states that failure classification follows the worker evidence, so an unreachable origin is never presented as a credential problem and no login is requested for it.'
+  review_after: '2027-01-15T01:38:00+00:00'
+  reviewed_at: '2026-12-22T02:51:00+08:00'
+  run_id: sirun_604de6324dbc4b5abe230129c8916a50
