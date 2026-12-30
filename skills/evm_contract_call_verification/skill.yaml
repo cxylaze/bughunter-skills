@@ -1,0 +1,24 @@
+name: evm_contract_call_verification
+title: EVM Contract Call Verification
+description: Verify EVM contract calldata and the on-chain result before and after execution when a preview or site display could be wrong.
+category: Finance
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - tx:0xa894a78f3ae82eaf54e9fcf12f67d70712c8288e996cc62762db72c844a3ac6c
+  - tx:0x92d05397ed60c18b75fa9debf2021a127aab991ff202238219a22e8248b4d0c0
+  - tx:0xb524c2d0e1c051b8c7dec0ac7dea21030f6e4a2cf406f4a0aa8fcfd040a1fc3d
+  - contract:0xaCe6E160FFA40C0d27F92e9349EEdbb1fA2BE0B5
+  - workspace/custom-skills/binance-agentic-wallet/SKILL.md
+  - load_evidence window 2026-10-28 to 2026-10-29
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: EVM contract-call objectives in the window show pre-execution calldata word checks and post-execution on-chain reads, with zero mispriced or below-floor executions caused by unchecked calldata or unverified on-chain state.
+    window_days: 30
+  needs_review: false
+  rationale: The BANKS listing incident shows the gap directly. A preview claimed 0.0009 BNB, but the executed listing stored only 53644180 wei because the price word was 70 hex characters instead of 64. The preview did not catch the error. Only a post-execution on-chain check found it, the listing was cancelled, and a relist was verified on chain at 900000000000000 wei. The existing binance_agentic_wallet skill at workspace/custom-skills/binance-agentic-wallet/SKILL.md covers preview and execute and notes that value is in wei, but a full read found no 64-character per-word calldata decoding check and no mandatory post-execution on-chain state read, and that skill is not managed by this loop so it cannot be updated here. The same trust gap appeared for mint availability, where site displays showed availability while chain state showed sold-out supply or zero mintable amount and a preview reverted. This new skill therefore teaches the missing reusable checks without duplicating the wallet skill's command flow, and it stops below-floor listings unless the user explicitly confirms them.
+  review_after: 2026-11-28T08:25:53.342070+00:00
+  reviewed_at: 2026-10-29T08:25:53.342070+00:00
+  run_id: sirun_f2a20b0773124ec7a88d001ec52917e6

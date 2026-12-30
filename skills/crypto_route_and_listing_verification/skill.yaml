@@ -1,0 +1,51 @@
+name: crypto_route_and_listing_verification
+title: Crypto Route, Price Bug, Listing, and Pump Verification
+description: Verify that a crypto arbitrage or swap and bridge price bug route is actually open, non custodial enough to pay out, and executable, an exchange listing schedule is current, or a new-token pump or dump report is still live, liquid, and correctly scoped, before reporting any of them.
+category: Finance
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-88eb1d72-1d2b-7fd7-930a-5e90da2f850e
+  - message:assistant-msg-297e0833-c359-a74b-fe1e-fe7eab7950ef
+  - message:assistant-msg-3d8b6098-7f25-e02b-4de4-59abee95db7a
+  - message:assistant-msg-89c7bb4d-4303-bbc9-18ea-2ae9feaf024f
+  - message:assistant-msg-2ddca259-19b1-552b-730d-7412bba20387
+  - message:assistant-msg-c57c0cb8-5537-8c1f-7b18-3fc2fbdfd67f
+  - message:assistant-msg-78544340-e888-4058-a75b-dc17ab59e35b
+  - message:53ec216e-29fe-82a0-9157-ab8ca426ecea
+  - message:6a39d9d8-91a3-8129-b382-1b6346cdcb51
+  - message:assistant-msg-b5b30903-2c99-9c4e-8bc6-501c182d4734
+  - message:assistant-msg-55150919-a0fe-a83c-e5d7-41a8c6f9c883
+  - message:assistant-msg-5f47c2eb-7cb1-bd36-f0c3-babe54555c6f
+  - message:assistant-msg-6d062a33-1f7d-2810-22cb-4a56c1ea6646
+  - message:assistant-msg-2839c238-f0aa-6a9b-45f9-246dea66309b
+  - message:assistant-msg-6009d6db-3c3f-7245-b57b-0ab7f3f67358
+  - message:assistant-msg-e1bc2cd8-6f67-b813-801a-ed6e2d28e559
+  - message:assistant-msg-abcb1aff-ba40-bc24-7c7a-417a9b4d80a5
+  - message:assistant-msg-87882015-3b7d-af26-4d3d-929ffe7ad237
+  - message:assistant-msg-1fcae6d8-6591-bd47-1401-f9c2ddb5acd0
+  - message:assistant-msg-d80cb7f5-25da-9352-55ca-1dc8c74f9f4e
+  - message:assistant-msg-17e619d6-19e6-d01c-5f32-2a9c9862b22c
+  - message:assistant-msg-80c9f272-938e-8507-26fc-e8a082715bff
+  - cron run ed061e05-0223-4a86-8922-61bbc5d867ac on 2026-12-20
+  - message:assistant-msg-e3fd2bbb-3f04-3c82-4b90-e71182060bb4
+  - message:assistant-msg-16f6900b-32d1-326f-4991-f63c501e9dda
+  - message:696d01dd-595b-8bb3-a102-7a19236d8ad3
+  - message:ab28157c-8422-8614-ba45-174f845d8bd6
+  - message:assistant-msg-f31770e7-f573-46e2-8bc1-7f4982316d9d
+  - message:assistant-msg-e8222ff0-9656-426e-a570-fc8d7c8a695f
+  - message:116397f7-e529-85f8-9cc8-1e777f624042
+  - message:b692dc38-fbfc-856b-a6a9-7e028fd9a1e2
+  - message:9ff6146a-37d6-86cb-b4e8-5250ef0c88c0
+  - message:assistant-msg-e29f8a7c-cd29-4ce9-80ce-6769436d80b4
+  - message:assistant-msg-74350166-3d17-4a2b-b099-84ab4886ec4a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Arbitrage and listing reports classify venue, structure, and spread source with matching checks and cross-type costs, and show exact token identity, deposit and withdraw status for the exact network on both legs before any manual check is asked of the user, executable multi-size quotes after fees and slippage, and a rechecked official schedule tracked per coin and per pair with ticker-confirmed trading and pair volume checked before any price is quoted, with trapped spreads and closed candidates labelled as such, and new-token pump reports rechecked for price and liquidity immediately before sending with no arbitrage offer attached when the catalyst is unverified and volume dwarfs liquidity, no sub-day pair percentage or wash-driven gross volume counted toward a report threshold, and dump-cause claims scoped to the wallets and venues actually observed, with marginal risk-flag-only pump candidates held rather than sent with warnings and later candidates in a window judged against the reports already sent, and flash loan cycle quotes treated as a first filter until forced-apart venue quotes and an atomic simulation with the loan fee confirm them. Swap and bridge price bug reports separate catalog prices from executable quotes, verify the exit side and minimum receive, explain wrapped token and rebase artifacts, state scan coverage, and screen custody and provider hold risk before presenting a candidate, with deposit to provider routes prone to freezing held out of the candidate list.
+    window_days: 30
+  needs_review: false
+  rationale: 'Between 2026-12-14 and 2026-12-15 the same verification gaps recurred in different forms. A persistent screen spread was first put to the user as a manual deposit-status screenshot check, and a second candidate was left depending on a manual withdraw-fee check, yet public network-status sources later settled the first route as closed on the deposit leg and another as closed on the withdraw leg, so both spreads were trapped rather than executable. The withdraw-fee candidate gap also closed the same evening, which required explicitly cancelling the manual ask. Separately an exchange listing was reported as already trading at its originally scheduled time and a price move was attributed to it, then corrected the same day when the start turned out to have been delayed by two hours. No shipped skill covers crypto arbitrage or exchange listing verification, and the managed monitor skill covers wallet balances and listing coverage rather than transfer routes, executable quotes, or listing schedules. This skill teaches those checks as one method without copying token addresses or task records into the file. Update 2026-12-16: at the user''s request to use an X post taxonomy for the skill, main chat folded venue, structure, spread-source, and MEV classification plus latency, congested gas, price impact, token risk, and inventory costs into this skill, since the post carried no link, repo, or code to install. The same-day Solana scan then applied it, labelling closed-leg spreads trapped, stating uncovered venues, repeating multi-size quotes, and cancelling the remaining manual fee check once a token transfer fee settled the candidate. Update 2026-12-18: a grouped exchange listing on 2026-12-17 was delayed twice and then split, with one coin delayed a third time while its sibling opened on the revised schedule, and the sibling USDT pairs stayed too thin to quote while the BTC pairs carried the volume. The reports handled this correctly, correcting each schedule move promptly and confirming trading from the public ticker, so the skill now codifies per-coin and per-pair schedule tracking, ticker confirmation, and a pair-volume check before quoting a price. Update 2026-12-19: a new-token pump report passed the watch thresholds on a morning snapshot with an unverified catalyst and volume about 19 times its pool liquidity, carried an arbitrage-check offer, and had collapsed about 99.7 percent with liquidity mostly drained by an early-afternoon recheck, which forced a follow-up cancelling the offer. A separate pending pump that morning was correctly held after a live recheck showed it had already cooled. The skill now gates pump reports on an immediate pre-send recheck of price, liquidity, and volume for the exact mint, a volume-to-liquidity comparison, and no arbitrage offer while the catalyst is unverified and volume dwarfs liquidity. Update 2026-12-20: that gate was applied the next day, with no arbitrage offer on a new token whose volume was about 21 times its liquidity and whose catalyst was unverified, but the report still went out on gross volume even though the pair was under a day old so its 24 hour percentage was a data artifact and an earlier check put organic volume at only about 1.85 percent, while a similar low-organic candidate that morning was correctly held as pending and never sent. The skill now says a sub-day percentage cannot satisfy a move threshold, a volume threshold applies to the organic share when one is reported with its source and time, and on-chain dump forensics, which that day correctly separated a deployer not selling on DEX from unobservable exchange and futures sales, must state that blind spot instead of clearing the team. Update 2026-12-21: five memecoin reports went out on 2026-12-20 and the user then stopped all proactive information that evening. The last two, that afternoon and evening, were marginal candidates sent with risk warnings attached, one already cooling from its peak with an unverified catalyst and volume about 17 times liquidity, the other with liquidity only just above the minimum, a developer exit seconds after launch, a transfer fee, and many copycats, so warnings alone did not make either worth interrupting for and no check counted the reports already sent that day. The skill now holds a candidate whose case is mostly risk flags with no verified catalyst, material listing, or actionable route, and raises the bar for later candidates in a window against the cumulative reports already sent. The same night, flash loan arbitrage scanners built at the user request correctly reported every route negative and stated that an aggregator cycle quote is only a first filter, because the exit quote is taken before the entry leg moves its pool, so a positive result still needs venues forced apart and an atomic simulation. That caveat lived only in the chat report, so the skill now codifies it with quoted and conservative results reported separately. Update 2026-12-23: a day of swap and bridge price bug audits correctly separated catalog prices from executable exit quotes, explained a wrapped token discount and rebase artifacts, and reported scan coverage, but one candidate built from two instant swap providers was presented as a genuine anomaly before its custody and hold risk was screened. The user then asked twice whether the venues were safe, said the route was prone to being frozen, and told Muse not to report routes like that and to prefer wallet connect only routes. The skill now screens who holds funds and the provider hold terms before presenting a candidate, and codifies the price bug audit method that otherwise lived only in chat reports.'
+  review_after: '2027-01-22T02:29:00+08:00'
+  reviewed_at: '2026-12-23T02:29:00+08:00'

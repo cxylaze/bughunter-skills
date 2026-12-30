@@ -1,0 +1,29 @@
+name: custom_connector_token_404_diagnosis
+title: Custom Connector Token 404 Diagnosis
+description: Diagnose a 404 from a custom connector whose token sits in the URL path, such as a Telegram BotFather bot token, before asking the user to re-enter or rotate it again.
+category: Work and knowledge
+include_in_prompt: false
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:83a40b91-b806-8f7c-84d9-d945d6366e0a
+  - message:2c26117e-dd6c-85b1-9ea2-a9f06c1435cc
+  - message:e202f68f-fb65-87fb-a892-b6866a5bb36d
+  - message:assistant-msg-e1f306b5-6ccf-4dbd-a2dc-d77a12d69d3e
+  - message:4b530c32-6630-8633-80d2-ded0968f9bdf
+  - message:c2ff3eb1-2f71-8eb1-9393-e852edf80546
+  - message:ca4a093f-223f-8bc4-8343-819640311d39
+  - message:475c3915-7eee-896d-8254-bd8286741f16
+  - message:85848b84-d116-8d91-85f4-7912849b310e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Custom connector setups with a path segment token show the registered placement and helper URL shape matched before entry, a 404 diagnosed from the provider error description, provider identity, and substitution check before the token is blamed, no identical secure link reissued after the same 404 without a changed variable, and each user step given complete with what was verified and what success looks like.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-23 a Telegram bot setup looped for hours across two chats. A token pasted in chat was correctly refused and rotation requested, but the first connector was registered with a placement including the method suffix, a second near identical provider was then created, and repeated harmless identity reads returned 404. Each time the reply was a fragment blaming an invalid, revoked, or incompletely copied token and the same secure link was reissued, without reading the provider error description, checking which provider card the user had filled against the helper provider, or matching the registered placement to the helper URL shape. The user asked repeatedly why it was always 404, said there were too many questions, asked to be guided to completion, and later asked for replies that are not too short. The shipped custom connector setup skill already says to get placement right first time and to check placement on 401 or 403, but it does not cover 404 for path segment tokens, duplicate providers, or guided entry. This amendment adds exactly that correction.
+  review_after: '2027-01-23T05:06:00+08:00'
+  reviewed_at: '2026-12-24T05:06:00+08:00'
