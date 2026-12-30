@@ -1,0 +1,36 @@
+name: third_party_skill_install
+title: Third Party Skill Install
+description: Install, verify, share, and publish skills the user brings from posts, repositories, or documents only after inspecting provenance and executable parts, flagging anything suspicious, and verifying the exact state at every destination and on any repository remote.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-b0148cd9-abf1-4868-b116-0c3cdffa6883
+  - message:4570c3b7-a3cd-8d61-8f6a-4596eca56bae
+  - message:assistant-msg-de2ce7c8-2df7-4bed-a25c-1b38c1fb44d6
+  - message:aace0c37-c1c6-8377-87ae-c369bcd82b7c
+  - message:assistant-msg-4babe086-b80a-492e-8136-c0f9a2eead04
+  - message:assistant-msg-8235a606-0a6c-410c-4bf8-f309c75efc0e
+  - message:2a7176a7-2d81-8073-ae45-207c913c9cbb
+  - message:assistant-msg-03bf9736-43cd-4bd4-bf7a-61140fccede3
+  - message:24babe9e-8028-4034-b1e6-d9d9c44b44fb
+  - message:92710e09-7519-407b-ac32-705313bd605a
+  - message:05bbdb5c-5ba7-486d-ab14-3ac4ff2145cd
+  - message:808a6262-00d3-414e-9d94-d0cd27d7fe21
+  - message:7a518ed4-cf12-47f3-9411-193473172df7
+  - message:85ed889c-aa35-4d3d-9bf8-1c056d21e583
+  - message:assistant-msg-01a2bb7c-7a5d-7d27-adae-0593379a2829
+  - message:aef8295f-ce36-8dd1-8b64-b0baaaf95dd3
+  - message:07adb6b5-b233-8dcf-892e-44bd1b6b1449
+  - message:3db79da2-e6a6-8bd1-9f5d-84094ced3af6
+  - message:e7298af0-b157-844e-b921-344ecd3a0e16
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Installs show provenance and executable part inspection first, flag suspicious scripts, hooks, credential requests, or strange instructions before copying, and land markdown only unless the user agrees to a specific executable part. Each tool and destination is reported at its exact cloned, installed, running, used, verified, sent but unconfirmed, or not installed state, with parity checked at the destination itself. Repository updates and visibility changes are scanned for credentials, private memory, and personal data first, with remote head, count, and visibility verified before success is claimed.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-22 the user repeatedly brought skills to install, a Solana pack plus four general packs, a catalogue of offensive pentest tools, five bug bounty repositories, and PDF skill files. The work went well when it paused on a security flag before copying four repositories, installed markdown only without scripts or hooks, warned that parts of the pentest catalogue were community copies of removed projects, and verified installs in skill search, and the user then made the rule explicit that anything suspicious must be reported before installation. No shipped or managed skill covers installing third party skills, and the method otherwise lived only in chat replies and memory. This skill codifies inspecting provenance and executable parts first, flagging suspicion before anything lands, installing the smallest safe subset within the scope the user chose, and verifying and reporting counts and exclusions. Update 2026-12-27. The user asked in one day whether a named skill was installed at the second agent, told the agent to install a tool checklist and a new skill at a local runtime and at the second agent, then asked whether all skills were installed at each destination and again whether skills and memory were installed in the runtime they were about to hunt from. Answers came as instant counts and a promise to ask the second agent, with no per destination verification of the named skills present and active or of what crossed over, so the parity question kept recurring. Update 2026-12-28. A correction admitted only one of four named tools was actually installed and running while the rest were cloned for audit, and another installed tool had never been used on a real target. A skill repository was updated with a file count claim, then made public on command with no reported content scan, and the user reversed it to private minutes later after also asking for memory to be shared.
+  review_after: '2027-01-28T22:49:00+08:00'
+  reviewed_at: '2026-12-28T22:49:00+08:00'
