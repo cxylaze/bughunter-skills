@@ -1,10 +1,10 @@
 # Bughunter Skills
 
-Koleksi 227 skill Markdown untuk bug bounty dan security audit oleh cxylaze bug hunter.
+Koleksi 230 skill Markdown untuk bug bounty dan security audit oleh cxylaze bug hunter.
 
 Semua file di repo ini Markdown/YAML saja, tanpa script/hook aktif. Gunakan hanya pada program yang memberi izin, scope resmi, akun dummy sendiri, dan bukti reproducible.
 
-## Skills (227)
+## Skills (230)
 
 - [agentic-bughunter-agentic-app-audit](skills/agentic-bughunter-agentic-app-audit/SKILL.md)
 - [agentic-bughunter-argus](skills/agentic-bughunter-argus/SKILL.md)
@@ -119,6 +119,8 @@ Semua file di repo ini Markdown/YAML saja, tanpa script/hook aktif. Gunakan hany
 - [bughunter-offensive-osint](skills/bughunter-offensive-osint/SKILL.md)
 - [bughunter-okta-attack](skills/bughunter-okta-attack/SKILL.md)
 - [bughunter-osint-methodology](skills/bughunter-osint-methodology/SKILL.md)
+- [bughunter-osm](skills/bughunter-osm/SKILL.md)
+- [bughunter-pentagi](skills/bughunter-pentagi/SKILL.md)
 - [bughunter-recon-scope-triage](skills/bughunter-recon-scope-triage/SKILL.md)
 - [bughunter-redteam-mindset](skills/bughunter-redteam-mindset/SKILL.md)
 - [bughunter-redteam-report-template](skills/bughunter-redteam-report-template/SKILL.md)
@@ -126,6 +128,7 @@ Semua file di repo ini Markdown/YAML saja, tanpa script/hook aktif. Gunakan hany
 - [bughunter-report-writing](skills/bughunter-report-writing/SKILL.md)
 - [bughunter-security-arsenal](skills/bughunter-security-arsenal/SKILL.md)
 - [bughunter-self-correction](skills/bughunter-self-correction/SKILL.md)
+- [bughunter-strix](skills/bughunter-strix/SKILL.md)
 - [bughunter-supply-chain-attack-recon](skills/bughunter-supply-chain-attack-recon/SKILL.md)
 - [bughunter-triage-validation](skills/bughunter-triage-validation/SKILL.md)
 - [bughunter-vmware-vcenter-attack](skills/bughunter-vmware-vcenter-attack/SKILL.md)
